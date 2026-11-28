@@ -1,0 +1,6 @@
+[
+  {"tool": "phone_connect", "args": {"task": "open the Clock app", "read_only": true}},
+  {"tool": "phone_observe", "args": {}},
+  {"tool": "phone_launch", "args": {"app": "com.apple.mobiletimer"}},
+  {"tool": "phone_release", "args": {"outcome": "done", "summary": "opened Clock"}}
+]
